@@ -6,11 +6,11 @@
 ## Miembros del equipo
 | Miembro                  | Implicación   |
 | ------------------------ |:-------------:|
-| Mira Otero, Antonio      |     10        |
-| Bwye Lera, Matthew       |     10        |
-| Navarro Rodríguez, Julio |     10        |
-| Castro Albertos, Juan    |     10        |
-| Márquez González, Diego  |     10        |
+| Mira Otero, Antonio      |      10       |
+| Bwye Lera, Matthew       |      10       |
+| Navarro Rodríguez, Julio |      10       |
+| Castro Albertos, Juan    |      10       |
+| Márquez González, Diego  |      10       |
 
 ## Enlaces de interés
 * [Repositorio de código](https://github.com/Anton1o007/evidentia)
