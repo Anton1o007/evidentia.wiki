@@ -11,6 +11,7 @@
 | Navarro Rodríguez, Julio |      10       |
 | Castro Albertos, Juan    |      10       |
 | Márquez González, Diego  |      10       |
+| De la prada Prados, Francisco Javier  |      10       |
 
 ## Enlaces de interés
 * [Repositorio de código](https://github.com/Anton1o007/evidentia)
