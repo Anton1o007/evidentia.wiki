@@ -11,3 +11,5 @@ git commmit -m "Funcionalidad: Done"
 Una vez se haya terminado la funcionalidad, se creará una pull request, en la que se detallará la funcionalidad implementada, los incrementos llevados a cabo, y los cambios realizados sobre el proyecto. En caso de que al realizar la pull request surjan errores, será el integrante que esté realizando la tarea, el encargado de solucionar dichos errores.
 
 Finalmente, otro integrante del grupo, revisará la pull request y, en caso de que no haya errores, aceptará dicha pull request, quedando finalizada la implementación de dicha funcionalidad.
+
+Por otro lado, en caso de que surjan errores en develop, se creará una subrama con el esquema "hotfix/nombre-problema", en la que se corregirá el error, y se mergeará siguiendo la política de commits definida anteriormente.
