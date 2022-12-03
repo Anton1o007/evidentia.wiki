@@ -13,3 +13,5 @@ Una vez se haya terminado la funcionalidad, se creará una pull request, en la q
 Finalmente, otro integrante del grupo, revisará la pull request y, en caso de que no haya errores, aceptará dicha pull request, quedando finalizada la implementación de dicha funcionalidad.
 
 Por otro lado, en caso de que surjan errores en develop, se creará una subrama con el esquema "hotfix/nombre-problema", en la que se corregirá el error, y se mergeará siguiendo la política de commits definida anteriormente.
+
+También, a la hora de realizar el testeo de las distintas funcionalidades, se creará una nueva rama tomando como base develop con el nombre "test/nombre-funcionalidad".
