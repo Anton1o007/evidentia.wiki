@@ -14,4 +14,4 @@ Finalmente, otro integrante del grupo, revisará la pull request y, en caso de q
 
 Por otro lado, en caso de que surjan errores en develop, se creará una subrama con el esquema "hotfix/nombre-problema", en la que se corregirá el error, y se mergeará siguiendo la política de commits definida anteriormente.
 
-También, a la hora de realizar el testeo de las distintas funcionalidades, se creará una nueva rama tomando como base develop con el nombre "test/nombre-funcionalidad".
+También, a la hora de realizar el testeo, se creará una nueva rama tomando como base develop con el nombre "test/tipo-de-testeo".
