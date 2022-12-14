@@ -1,10 +1,10 @@
 
-| Incidencia |
-| ------------- |:-------------:|
-| Nombre completo      |      --------------       |
-| Funcionalidad afectada |      --------------       |
-| Fecha    |      --------------       |
-| Fecha del próximo Milestone  |      --------------       |
+| Incidencia                                       |
+| -------------                    |:-------------:|
+| Nombre completo                  | ------------- |
+| Funcionalidad afectada           | ------------- |
+| Fecha                            | ------------- |
+| Fecha del próximo Milestone      | ------------- |
 
 
 | Miembro                  | Implicación   |
