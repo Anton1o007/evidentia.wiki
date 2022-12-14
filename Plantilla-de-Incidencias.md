@@ -7,7 +7,7 @@
 ## Miembros del equipo
 | Miembro                  | Implicación   |
 | ------------------------ |:-------------:|
-| Mira Otero, Antonio      |      10       |
-| Bwye Lera, Matthew       |      10       |
-| Navarro Rodríguez, Julio |      10       |
-| Castro Albertos, Juan    |      10       |
+| Mira Otero, Antonio      |      --------------       |
+| Bwye Lera, Matthew       |      --------------       |
+| Navarro Rodríguez, Julio |      --------------       |
+| Castro Albertos, Juan    |      --------------       |
