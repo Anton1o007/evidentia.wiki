@@ -10,16 +10,20 @@
 | Navarro Rodríguez, Julio             | X     | X       | X   | X    | 2      | Creación de Rol para cada comité          |
 
 ## Integración con otros equipos
-No procede debido a que somos un proyecto de Evidentia trabajando solos
+No procede debido a que somos un proyecto de Evidentia
 
 # Resumen ejecutivo
 
 ## Descripción del sistema
 
+
 ## Visión Global del proceso de Desarrollo
+
 
 ## Entorno de desarrollo
 
+
 ## Ejercicio de propuesta de cambio
+
 
 ## Conclusión y trabajo futuro
