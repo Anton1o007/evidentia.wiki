@@ -6,12 +6,12 @@
 
 ## Miembros del grupo
 
-* Bwye Lera, Matthew
-* Castro Albertos, Juan
-* de la Prada Prados, Francisco Javier
-* Márquez González, Diego
-* Mira Otero, Antonio
-* Navarro Rodríguez, Julio
+* [Bwye Lera, Matthew](https://github.com/MatthewBL)
+* [Castro Albertos, Juan](https://github.com/jca71)
+* [de la Prada Prados, Francisco Javier](https://github.com/Galeon2098)
+* [Márquez González, Diego](https://github.com/diemargon4)
+* [Mira Otero, Antonio](https://github.com/Anton1o007)
+* [Navarro Rodríguez, Julio](https://github.com/lintoeli)
 
 # Resumen de total de reuniones empleadas en el equipo
 
@@ -53,10 +53,6 @@
     * Acuerdo 2022-09-02: Se creará una release 1.1.0 cuando se hayan implementado los test de vista
 
 
-
-Reuniones (M0): Decision de proyecto, instalacion evidentia, decision de mejoras para evidentia
-Reuniones (M1): Asignacion de tareas, mergear tareas realizadas a develop, preparacion del M2
-Reuniones (M2): Revisar lineas de codigo y asignar tareas a miembros con menos lineas, desarrollo de test unitarios carga y vista, preparacion documentos wiki y release, video de presentacion y cierre de proyecto
 
 
 
