@@ -1,5 +1,6 @@
 # Indicadores del proyecto
 | Miembro del Equipo | Horas | Commits | LoC | Test | Issues | Incremento |
+| ------------------------ || ------------------------ || ------------------------ || ------------------------ || ------------------------ || ------------------------ |:-------------:|
 | Bwye Lera, Matthew | X | X | X | X | X | X |
 | Castro Albertos, Juan | X | X | X | X | X | X |
 | De la prada Prados, Francisco Javier | X | X | X | X | X | X |
