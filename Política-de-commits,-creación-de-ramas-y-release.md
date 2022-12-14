@@ -21,9 +21,9 @@ También, a la hora de realizar el testeo, se creará una nueva rama tomando com
 
 Para la creación de release se seguirá la siguiente estructura:
 
--Creación de una etiqueta con la estructura: vx.y.z
--Título: Version x.y.z
--Explicación detallada de las distintas funcionalidades implementadas para la release.
+* Creación de una etiqueta con la estructura: vx.y.z
+* Título: Version x.y.z
+* Explicación detallada de las distintas funcionalidades implementadas para la release.
 
 ### Nota sobre el versionado
 * x: Conjunto de funcionalidades que cambian significativamente el funcionamiento de la aplicación web.
