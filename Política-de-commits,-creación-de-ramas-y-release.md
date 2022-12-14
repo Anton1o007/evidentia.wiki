@@ -15,3 +15,17 @@ Finalmente, otro integrante del grupo, revisará la pull request y, en caso de q
 Por otro lado, en caso de que surjan errores en develop, se creará una subrama con el esquema "hotfix/nombre-problema", en la que se corregirá el error, y se mergeará siguiendo la política de commits definida anteriormente.
 
 También, a la hora de realizar el testeo, se creará una nueva rama tomando como base develop con el nombre "test/tipo-de-testeo".
+
+## Creación de release
+
+Para la creación de release se seguirá la siguiente estructura:
+
+-Creación de una etiqueta con la estructura: vx.y.z
+-Título: Version x.y.z
+-Explicación detallada de las distintas funcionalidades implementadas para la release.
+
+### Nota sobre el versionado
+
+-x: Conjunto de funcionalidades que cambian significativamente el funcionamiento de la aplicación web.
+-y: Funcionalidades nuevas que amplían la aplicación web
+-z: Arreglo de errores, bugs,...
