@@ -1,3 +1,4 @@
+## Política de commits y creación de ramas
 Durante el desarrollo del proyecto, se creará una rama por cada funcionalidad definida en el backlog del proyecto, cuyo nombre será del tipo "RI-idTarea/nombre-funcionalidad". Esta rama se creará en base a develop.
 
 Para los commits de las subramas se deberá seguir un esquema simple, como el que se indica a continuación:
