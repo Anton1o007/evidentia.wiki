@@ -26,7 +26,7 @@
 ## ACTA 2022-01
 * Asistentes: Todos los miembros
 * Acuerdos tomados:
->* Acuerdo 2022-01-01: Se trabajará con el sistema evidentia
+    * Acuerdo 2022-01-01: Se trabajará con el sistema evidentia
 
 
 
