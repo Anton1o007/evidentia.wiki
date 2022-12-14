@@ -1,7 +1,7 @@
 
 Se tomarán como incidencias aquellos contratiempos que encuentren los integrantes del equipo de desarrollo a la hora de producir código para los incrementos funcionales o en el despliegue de la aplicación; y que pueda comprometer el cumplimiento de las fechas de entrega previstas.
 
-## PROCEDIMIENTO DE GESTIÓN DE INCIDENCIAS
+## Procedimiento De Gestión de Incidencias
 
 En primer lugar se deberá registrar las incidencias indicadas por cada miembro del equipo de desarrollo mediante el servidor de Discord del equipo. Cuando un miembro del equipo desee expresar una incidencia deberá cumplimentar la plantilla reglamentaria (Plantilla de incidencias), en la que se debe aportar información relevante respecto a la incidencia tal como la funcionalidad a la que afecta o la fecha en la que se presentó dicha incidencia. 
 
