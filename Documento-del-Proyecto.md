@@ -5,5 +5,5 @@
 | Castro Albertos, Juan                | X     | X       | X   | X    | 2      | Añadir un cuadro de sugerencias a las actas          |
 | De la Prada Prados, Francisco Javier | X     | 3       | 518   | 0    | 2      | Creación de un gestor de contraseñas          |
 | Márquez González, Diego              | X     | 2       | 351   | 26    | 2      | Añadir un cuadro de sugerencias a las actas          |
-| Mira Otero, Antonio                  | X     | 4       | 595   | 0    | 3      | Creación de un gestor de contraseñas,              Creación de un gestor de empresas colaborativas           |
+| Mira Otero, Antonio                  | X     | 4       | 595   | 0    | 3      | Creación de un gestor de contraseñas y Creación de un gestor de empresas colaborativas           |
 | Navarro Rodríguez, Julio             | X     | X       | X   | X    | 2      | Creación de Rol para cada comité          |
