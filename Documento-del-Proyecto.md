@@ -1,7 +1,7 @@
 ## Indicadores del proyecto
 | Miembro del Equipo                   | Horas | Commits | LoC | Test | Issues | Incremento |
 | ------------------------ |:-------------:|:-------------:|:-------------:|:-------------:|:-------------:|:-------------:|
-| Bwye Lera, Matthew                   | X     | 4       | 363   | 0    | 2      | Creación de Rol para cada comité          |
+| Bwye Lera, Matthew                   | X     | 4       | 363   | 0    | 2      | Creación del rol colaborador para cada comité          |
 | Castro Albertos, Juan                | X     | X       | X   | X    | 2      | Añadir un cuadro de sugerencias a las actas          |
 | De la Prada Prados, Francisco Javier | X     | 3       | 518   | 0    | 2      | Creación de un gestor de contraseñas          |
 | Márquez González, Diego              | X     | 2       | 351   | 26    | 2      | Añadir un cuadro de sugerencias a las actas          |
