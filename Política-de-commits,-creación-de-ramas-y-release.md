@@ -26,7 +26,6 @@ Para la creación de release se seguirá la siguiente estructura:
 -Explicación detallada de las distintas funcionalidades implementadas para la release.
 
 ### Nota sobre el versionado
-
--x: Conjunto de funcionalidades que cambian significativamente el funcionamiento de la aplicación web.
--y: Funcionalidades nuevas que amplían la aplicación web
--z: Arreglo de errores, bugs,...
+* x: Conjunto de funcionalidades que cambian significativamente el funcionamiento de la aplicación web.
+* y: Funcionalidades nuevas que amplían la aplicación web
+* z: Arreglo de errores, bugs,...
