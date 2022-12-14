@@ -1,5 +1,5 @@
 
-| Incidencia                                       |
+| Incidencia             |                         |
 | -------------                    |:-------------:|
 | Nombre completo                  | ------------- |
 | Funcionalidad afectada           | ------------- |
