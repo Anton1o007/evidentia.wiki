@@ -5,9 +5,12 @@
 Nombre completo |  
 -- | --
 Funcionalidad afectada |  
-Fecha |  
-Fecha del próximo Milestone |  
-
-</div><br /></b><!--EndFragment-->
-</body>
-</html>
+ |  
+ |  
+| Miembro                  | Implicación   |
+| ------------------------ |:-------------:|
+| Mira Otero, Antonio      |      10       |
+| Nombre completo      |      10       |
+| Funcionalidad afectada |      10       |
+| Fecha    |      10       |
+| Fecha del próximo Milestone  |      10       |
