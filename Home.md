@@ -1,3 +1,3 @@
-## ¡Bienvenido a la Wiki oficial de Evidentia-101! 
+### ¡Bienvenido a la Wiki oficial de Evidentia-101! 
 
 Evidentia es un sistema de gestión automática de evidencias de trabajos de alumnos y alumnas. Fue originalmente pensado para las Jornadas InnoSoft Days organizadas en el ámbito de la asignatura Evolución y Gestión de la Configuración.
